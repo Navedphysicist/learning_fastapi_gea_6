@@ -32,8 +32,7 @@ def get_order_price(
             "discount_applied": False,
             "final_price": total
         }
-        
-     
+         
      
 class OrderModel(BaseModel):
     order_id : int
@@ -56,20 +55,3 @@ def create_order(order:OrderModel):
         
         
         
-# client send this data
-# {
-#     "order_id": 101,
-#     "item_name": "Wireless Mouse",
-#     "quantity": 2,
-#     "price_per_item": 599.0
-# }
-
-# # server send this data
-# {
-#     "message": "Order created!",
-#     "order_summary": {
-#         "order_id": 101,
-#         "item": "Wireless Mouse",
-#         "total_amount": 1198.0
-#     }
-# }
